@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#222;
+color:white;
+padding:20px 0;
+text-align:center;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#00adb5;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+padding:30px 0;
+}
+
+section{
+margin-bottom:50px;
+}
+
+h2{
+margin-bottom:20px;
+color:#222;
+border-bottom:3px solid #00adb5;
+display:inline-block;
+padding-bottom:5px;
+}
+
+.about{
+display:flex;
+gap:20px;
+align-items:center;
+}
+
+.about img{
+width:200px;
+border-radius:10px;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+}
+
+.skill{
+background:white;
+padding:15px;
+border-radius:8px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.project{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.project h3{
+margin-bottom:10px;
+}
+
+.resume{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.contact form{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.contact input,
+.contact textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.contact button{
+background:#00adb5;
+color:white;
+border:none;
+padding:10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.contact button:hover{
+background:#007b80;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Your Name</h1>
+<p>Web Developer | Designer | Programmer</p>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#resume">Resume</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="container">
+
+<section id="about">
+<h2>About Me</h2>
+
+<div class="about">
+<img src="profile.jpg" alt="Profile Photo">
+
+<p>
+Hello! I am a passionate web developer who enjoys building modern,
+responsive websites and web applications. I specialize in front-end
+development but also have experience with backend technologies.
+
+I enjoy solving problems, learning new technologies, and building
+creative digital experiences.
+</p>
+
+</div>
+</section>
+
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">React</div>
+<div class="skill">Node.js</div>
+<div class="skill">Python</div>
+<div class="skill">Git</div>
+<div class="skill">UI/UX Design</div>
+</div>
+
+</section>
+
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>
+A personal portfolio website to showcase my projects and skills.
+Built using HTML, CSS, and JavaScript.
+</p>
+</div>
+
+<div class="project">
+<h3>E-commerce Website</h3>
+<p>
+An online shopping platform with product listings, cart functionality,
+and payment integration.
+</p>
+</div>
+
+<div class="project">
+<h3>Task Manager App</h3>
+<p>
+A web application that allows users to manage daily tasks and track progress.
+Built with React and Node.js.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="resume">
+<h2>Resume</h2>
+
+<div class="resume">
+
+<h3>Education</h3>
+<p>Bachelor's Degree in Computer Science</p>
+
+<h3>Experience</h3>
+<p>Frontend Developer - XYZ Company</p>
+
+<h3>Download Resume</h3>
+<a href="resume.pdf" target="_blank">Click here to download</a>
+
+</div>
+
+</section>
+
+
+<section id="contact">
+<h2>Contact Me</h2>
+
+<div class="contact">
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="5" placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+</div>
+
+</section>
+
+</div>
+
+
+<footer>
+<p>© 2026 Your Name | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
